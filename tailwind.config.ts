@@ -23,66 +23,59 @@ const config = {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
-        background: "hsl(var(--background))",
-        foreground: "hsl(var(--foreground))",
+        background: "#FAFAF9", // Warm Off-White
+        foreground: "#1A1A1A", // Warm Charcoal
         primary: {
-          DEFAULT: "#1E40AF", // Royal Blue
-          foreground: "hsl(var(--primary-foreground))",
+          DEFAULT: "#E76F51", // Soft Terracotta
+          foreground: "#FFFFFF",
         },
         secondary: {
-          DEFAULT: "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
+          DEFAULT: "#F4A261", // Muted Orange
+          foreground: "#FFFFFF",
         },
         destructive: {
-          DEFAULT: "hsl(var(--destructive))",
-          foreground: "hsl(var(--destructive-foreground))",
+          DEFAULT: "#E63946",
+          foreground: "#FFFFFF",
         },
         muted: {
-          DEFAULT: "hsl(var(--muted))",
-          foreground: "hsl(var(--muted-foreground))",
+          DEFAULT: "#F0EFEB",
+          foreground: "#6B7280",
         },
         accent: {
-          DEFAULT: "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
+          DEFAULT: "#2A9D8F", // Sage Green
+          foreground: "#FFFFFF",
         },
         popover: {
-          DEFAULT: "hsl(var(--popover))",
-          foreground: "hsl(var(--popover-foreground))",
+          DEFAULT: "#FFFFFF",
+          foreground: "#1A1A1A",
         },
         card: {
-          DEFAULT: "hsl(var(--card))",
-          foreground: "hsl(var(--card-foreground))",
+          DEFAULT: "#FFFFFF",
+          foreground: "#1A1A1A",
         },
-        // Custom church colors
-        "royal-blue": {
-          50: "#EFF6FF",
-          100: "#DBEAFE",
-          200: "#BFDBFE",
-          300: "#93C5FD",
-          400: "#60A5FA",
-          500: "#3B82F6",
-          600: "#1E40AF", // Primary
-          700: "#1E3A8A",
-          800: "#1E3A8A",
-          900: "#1E3A8A",
+        // Modern Sanctuary Palette
+        "warm-white": {
+          50: "#FAFAF9",
+          100: "#F5F5F4",
+          200: "#E7E5E4",
         },
-        "accent-gold": {
-          50: "#FFFBEB",
-          100: "#FEF3C7",
-          200: "#FCD34D",
-          300: "#FBBF24",
-          400: "#F59E0B", // Primary accent
-          500: "#D97706",
-          600: "#B45309",
-          700: "#92400E",
-          800: "#78350F",
-          900: "#451A03",
+        "warm-charcoal": {
+          800: "#292524",
+          900: "#1C1917",
+        },
+        "soft-coral": {
+          400: "#F4A261",
+          500: "#E76F51",
+        },
+        "sage": {
+          500: "#2A9D8F",
+          600: "#264653",
         },
       },
       borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
+        lg: "1.5rem",
+        md: "1rem",
+        sm: "0.5rem",
       },
       keyframes: {
         "accordion-down": {
@@ -110,7 +103,8 @@ const config = {
         "fade-in-up": "fadeInUp 0.8s ease-out forwards",
       },
       fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
+        sans: ["var(--font-jakarta)", "system-ui", "sans-serif"],
+        display: ["var(--font-tenor)", "Georgia", "serif"],
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",

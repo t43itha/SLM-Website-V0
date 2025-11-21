@@ -5,95 +5,68 @@ import { Input } from "@/components/ui/input"
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-b from-blue-900 to-blue-950 text-white">
-
-      {/* Main Footer Content */}
-      <div className="container mx-auto px-4 py-12">
-        <div className="grid md:grid-cols-4 gap-8">
-          {/* Church Info */}
-          <div className="space-y-4">
-            <div className="flex items-center space-x-2">
-              <div className="bg-yellow-500 p-2 rounded-lg">
-                <Heart className="h-6 w-6 text-blue-900" />
+    <footer className="bg-[#1C1917] text-[#FAFAF9] border-t border-[#292524]">
+      <div className="container mx-auto px-6 py-20">
+        <div className="grid md:grid-cols-4 gap-16">
+          {/* Brand */}
+          <div className="space-y-8">
+            <div className="flex items-center space-x-3">
+              <div className="bg-[#E76F51] p-2.5 rounded-full">
+                <Heart className="h-5 w-5 text-white fill-white" />
               </div>
-              <div>
-                <div className="font-bold text-lg">Royalhouse Chapel</div>
-                <div className="text-sm text-blue-200">SLM</div>
-              </div>
+              <span className="font-display font-medium text-2xl tracking-tight">Royalhouse</span>
             </div>
-            <p className="text-blue-200 text-sm">Touching Our Generation With The Power Of God</p>
+            <p className="text-[#A8A29E] text-sm leading-relaxed font-light">
+              A community of faith, hope, and love in the heart of South London.
+            </p>
           </div>
 
-          {/* Quick Links */}
+          {/* Links */}
           <div>
-            <h4 className="font-bold text-lg mb-4">Quick Links</h4>
-            <div className="space-y-2">
-              {["Service Times", "About Us", "Give Online", "Contact Us", "Prayer Request"].map((link) => (
-                <Link key={link} href="#" className="block text-blue-200 hover:text-white transition-colors text-sm">
+            <h4 className="font-display text-lg mb-8 text-white">Discover</h4>
+            <div className="space-y-4">
+              {["Service Times", "About Us", "Give Online", "Contact Us"].map((link) => (
+                <Link key={link} href="#" className="block text-[#A8A29E] hover:text-[#E76F51] transition-colors text-sm font-light">
                   {link}
                 </Link>
               ))}
             </div>
           </div>
 
-          {/* Contact Info */}
+          {/* Contact */}
           <div>
-            <h4 className="font-bold text-lg mb-4">Contact Info</h4>
-            <div className="space-y-3">
-              <div className="flex items-start space-x-2">
-                <MapPin className="h-4 w-4 text-yellow-400 mt-1 flex-shrink-0" />
-                <div className="text-blue-200 text-sm">
-                  <div>Kingsdale Foundation School</div>
-                  <div>Dulwich, SE21 8SB, London</div>
-                </div>
-              </div>
-              <div className="flex items-center space-x-2">
-                <Phone className="h-4 w-4 text-yellow-400" />
-                <span className="text-blue-200 text-sm">07432 031 192</span>
-              </div>
-              <div className="flex items-center space-x-2">
-                <Mail className="h-4 w-4 text-yellow-400" />
-                <span className="text-blue-200 text-sm">info@royalhouseslm.org</span>
+            <h4 className="font-display text-lg mb-8 text-white">Visit Us</h4>
+            <div className="space-y-6 text-sm text-[#A8A29E] font-light">
+              <p className="leading-relaxed">Kingsdale Foundation School<br />Alleyn Park, Dulwich<br />London SE21 8SB</p>
+              <div className="space-y-2">
+                <p className="hover:text-white transition-colors cursor-pointer">07432 031 192</p>
+                <p className="hover:text-white transition-colors cursor-pointer">info@royalhouseNCC.org</p>
               </div>
             </div>
           </div>
 
-          {/* Social Media */}
+          {/* Social */}
           <div>
-            <h4 className="font-bold text-lg mb-4">Follow Us</h4>
-            <div className="flex space-x-3">
-              {[
-                { icon: Facebook, href: "#" },
-                { icon: Instagram, href: "#" },
-                { icon: Youtube, href: "#" },
-                { icon: Twitter, href: "#" },
-              ].map((social, index) => (
+            <h4 className="font-display text-lg mb-8 text-white">Connect</h4>
+            <div className="flex space-x-4">
+              {[Facebook, Instagram, Youtube, Twitter].map((Icon, index) => (
                 <Link
                   key={index}
-                  href={social.href}
-                  className="bg-white/10 hover:bg-yellow-500 p-2 rounded-lg transition-colors group"
+                  href="#"
+                  className="bg-[#292524] p-3 rounded-full text-[#A8A29E] hover:text-white hover:bg-[#E76F51] transition-all duration-300"
                 >
-                  <social.icon className="h-5 w-5 text-blue-200 group-hover:text-blue-900" />
+                  <Icon className="h-5 w-5" />
                 </Link>
               ))}
             </div>
           </div>
         </div>
-      </div>
 
-      {/* Bottom Bar */}
-      <div className="border-t border-blue-800">
-        <div className="container mx-auto px-4 py-6">
-          <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-blue-200 text-sm">© 2025 Royalhouse Chapel SLM. All rights reserved.</p>
-            <div className="flex space-x-6 mt-4 md:mt-0">
-              <Link href="#" className="text-blue-200 hover:text-white text-sm transition-colors">
-                Privacy Policy
-              </Link>
-              <Link href="#" className="text-blue-200 hover:text-white text-sm transition-colors">
-                Terms of Service
-              </Link>
-            </div>
+        <div className="border-t border-[#292524] mt-20 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+          <p className="text-[#57534E] text-sm font-light">© 2025 Royalhouse Chapel NCC. All rights reserved.</p>
+          <div className="flex space-x-8 text-sm text-[#57534E] font-light">
+            <Link href="#" className="hover:text-[#A8A29E] transition-colors">Privacy Policy</Link>
+            <Link href="#" className="hover:text-[#A8A29E] transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>

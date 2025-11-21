@@ -2,11 +2,12 @@
 
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import { ArrowRight, Play } from 'lucide-react'
 
 export default function HeroSection() {
 
   return (
-    <section className="relative h-screen flex items-center justify-center overflow-hidden -mt-16">
+    <section className="relative h-screen w-full flex items-center justify-center overflow-hidden">
       {/* Video Background */}
       <div className="absolute inset-0 z-0">
         <video
@@ -19,66 +20,58 @@ export default function HeroSection() {
         >
           <source src="/slm-hero.mp4" type="video/mp4" />
         </video>
-        {/* Video Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
+        {/* Warm Overlay */}
+        <div className="absolute inset-0 bg-[#292524]/30 mix-blend-multiply" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#292524]/60 via-transparent to-transparent" />
       </div>
 
-
       {/* Hero Content */}
-      <div className="relative z-10 text-center text-white max-w-5xl mx-auto px-4">
-        {/* Overline */}
-        <div className="inline-flex items-center gap-2 mb-6 animate-fade-in-up">
-          <div className="w-8 h-px bg-yellow-400"></div>
-          <span className="text-yellow-400 font-medium tracking-widest text-sm uppercase">
-            Welcome Home
-          </span>
-          <div className="w-8 h-px bg-yellow-400"></div>
+      <div className="relative z-10 w-full max-w-5xl mx-auto px-6 flex flex-col items-center text-center">
+        
+        {/* Badge */}
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-8 animate-fade-in-up">
+          <span className="text-white/90 text-sm font-medium tracking-wide uppercase font-sans">Welcome Home</span>
         </div>
-        
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in-up animation-delay-200 leading-tight">
-          Royalhouse Chapel
+
+        <h1 className="font-display text-6xl md:text-8xl lg:text-9xl font-normal text-white mb-8 animate-fade-in-up animation-delay-200 leading-[0.95] tracking-tight">
+          Royalhouse <br />
+          <span className="italic font-light">Chapel</span>
         </h1>
-        
-        <p className="text-xl md:text-2xl text-yellow-400 font-semibold mb-4 animate-fade-in-up animation-delay-400 max-w-3xl mx-auto leading-relaxed">
-          South London Mission
-        </p>
-        
-        <p className="text-lg md:text-xl text-white/80 mb-12 animate-fade-in-up animation-delay-500 max-w-2xl mx-auto font-light">
-          Experience God's love, grow in faith, and connect with our community
+
+        <p className="text-xl md:text-2xl text-white/90 font-light mb-10 animate-fade-in-up animation-delay-400 max-w-2xl leading-relaxed font-sans">
+          New Covenant Centre — A place where faith feels like home and everyone belongs.
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in-up animation-delay-700">
+        <div className="flex flex-col sm:flex-row gap-5 animate-fade-in-up animation-delay-600">
           <Button
             size="lg"
-            className="bg-yellow-500 hover:bg-yellow-400 text-black font-bold px-10 py-4 text-lg rounded-full transform hover:scale-105 transition-all duration-300 shadow-2xl hover:shadow-yellow-500/25 border-0"
+            className="bg-[#E76F51] hover:bg-[#F4A261] text-white font-medium px-10 py-7 text-lg rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1 border-0"
             asChild
           >
             <Link href="#when-we-gather">
               Join Us Sunday
             </Link>
           </Button>
+
           <Button
             size="lg"
-            variant="ghost"
-            className="text-white hover:text-yellow-400 px-8 py-4 text-lg font-medium transition-all duration-300 group bg-transparent border-0"
+            variant="outline"
+            className="bg-white/10 border-white/30 text-white hover:bg-white/20 hover:text-white hover:border-white/50 px-10 py-7 text-lg font-medium rounded-full backdrop-blur-md transition-all duration-300 hover:-translate-y-1"
             asChild
           >
-            <Link href="https://www.youtube.com/@powerlinetv" target="_blank" rel="noopener noreferrer">
-              <span className="flex items-center gap-2">
-                Watch Online
-                <svg className="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
-                </svg>
-              </span>
+            <Link href="https://www.youtube.com/@powerlinetv" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3">
+              <Play className="w-4 h-4 fill-current" />
+              Watch Online
             </Link>
           </Button>
         </div>
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10">
-        <div className="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center">
-          <div className="w-1 h-3 bg-white/70 rounded-full mt-2 animate-bounce" />
+      <div className="absolute bottom-12 left-1/2 transform -translate-x-1/2 z-10 animate-fade-in-up animation-delay-1000">
+        <div className="flex flex-col items-center gap-3 opacity-70 hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+          <span className="text-xs uppercase tracking-widest text-white font-medium">Scroll</span>
+          <div className="w-[1px] h-12 bg-white/50"></div>
         </div>
       </div>
     </section>

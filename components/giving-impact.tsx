@@ -31,76 +31,81 @@ export default function GivingImpact() {
   ]
 
   return (
-    <section className="py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white relative overflow-hidden">
-      {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-10">
-        <div className="absolute inset-0 bg-gradient-to-r from-yellow-400/20 to-transparent" />
-      </div>
+    <section className="py-24 bg-[#264653] text-white relative overflow-hidden">
+      {/* Abstract shapes */}
+      <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#2A9D8F]/20 rounded-full blur-3xl -mr-20 -mt-20"></div>
+      <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[#E76F51]/20 rounded-full blur-3xl -ml-20 -mb-20"></div>
 
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold mb-4">Your Generosity Changes Lives</h2>
-          <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-            Every gift makes a difference. Your tithes and offerings support our mission to touch lives with God's power
-            and help us build a permanent home for our growing church family.
-          </p>
-        </div>
-
-        {/* Impact Stats */}
-        <div className="grid md:grid-cols-3 gap-6 mb-12">
-          {impactStats.map((stat, index) => (
-            <Card key={index} className="bg-white/10 backdrop-blur-sm border border-white/20 text-white">
-              <CardContent className="p-6 text-center">
-                <div className="bg-white/20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <stat.icon className={`h-8 w-8 ${stat.color}`} />
+      <div className="container mx-auto px-6 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-20 items-center">
+          <div>
+            <h2 className="font-display text-4xl font-normal mb-6">Generosity Changes Lives</h2>
+            <p className="text-xl text-white/80 font-light mb-10 leading-relaxed">
+              Every gift is a seed sown into fertile ground. Together, we're building a legacy of hope and transformation for generations to come.
+            </p>
+            
+            <div className="space-y-8">
+              <div className="flex items-center gap-6">
+                <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center backdrop-blur-sm">
+                  <Users className="h-8 w-8 text-[#E9C46A]" />
                 </div>
-                <div className="text-3xl font-bold mb-1">{stat.number}</div>
-                <div className="text-blue-100">{stat.label}</div>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-
-        {/* Building Fund Progress */}
-        <Card className="bg-white/10 backdrop-blur-sm border border-white/20 mb-12">
-          <CardContent className="p-8">
-            <div className="text-center mb-6">
-              <h3 className="text-2xl font-bold text-white mb-2">Building Our Permanent Home</h3>
-              <p className="text-blue-100">Help us establish a lasting foundation for ministry</p>
-            </div>
-
-            <div className="max-w-2xl mx-auto">
-              <div className="flex justify-between items-center mb-2">
-                <span className="text-white font-semibold">Progress</span>
-                <span className="text-yellow-400 font-bold">{buildingProgress}% Complete</span>
+                <div>
+                  <div className="text-3xl font-display mb-1">150+</div>
+                  <div className="text-sm text-white/60 uppercase tracking-widest font-medium">Families Supported</div>
+                </div>
               </div>
-              <Progress value={buildingProgress} className="h-3 mb-4" />
-              <div className="flex justify-between text-sm text-blue-100">
-                <span>£0</span>
-                <span>Goal: £400,000</span>
+              
+              <div className="flex items-center gap-6">
+                <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center backdrop-blur-sm">
+                  <Home className="h-8 w-8 text-[#E76F51]" />
+                </div>
+                <div>
+                  <div className="text-3xl font-display mb-1">£250K</div>
+                  <div className="text-sm text-white/60 uppercase tracking-widest font-medium">Building Fund Raised</div>
+                </div>
               </div>
             </div>
-          </CardContent>
-        </Card>
 
-        {/* Call to Action */}
-        <div className="text-center space-y-6">
-          <h3 className="text-2xl font-bold">Ready to Make an Impact?</h3>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button
-              size="lg"
-              className="bg-yellow-500 hover:bg-yellow-600 text-black font-semibold px-8 py-4 text-lg transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
-            >
-              Give Now
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="border-2 border-white text-white hover:bg-white hover:text-blue-900 px-8 py-4 text-lg transform hover:scale-105 transition-all duration-300 backdrop-blur-sm bg-transparent"
-            >
-              Learn About Building Project
-            </Button>
+            <div className="mt-12 flex gap-4">
+              <Button className="bg-[#E76F51] hover:bg-[#F4A261] text-white px-10 py-7 rounded-full font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all border-0">
+                Give Now
+              </Button>
+              <Button variant="outline" className="border-white/30 text-white hover:bg-white/10 px-10 py-7 rounded-full font-medium backdrop-blur-sm">
+                Learn More
+              </Button>
+            </div>
+          </div>
+
+          {/* Progress Card */}
+          <div className="bg-white/10 backdrop-blur-md rounded-3xl p-10 border border-white/10 shadow-2xl">
+            <div className="mb-10">
+              <h3 className="font-display text-2xl mb-2">Building Our Home</h3>
+              <p className="text-white/70 font-light">Help us establish a permanent sanctuary.</p>
+            </div>
+
+            <div className="space-y-4 mb-10">
+              <div className="flex justify-between text-sm font-medium tracking-wide">
+                <span className="text-[#E9C46A]">{buildingProgress}% Complete</span>
+                <span className="text-white/50">Goal: £400k</span>
+              </div>
+              <div className="h-3 bg-black/20 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-gradient-to-r from-[#E76F51] to-[#E9C46A] rounded-full transition-all duration-1000"
+                  style={{ width: `${buildingProgress}%` }}
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-2 gap-8 pt-8 border-t border-white/10">
+              <div>
+                <span className="block text-3xl font-display mb-1">£0</span>
+                <span className="text-sm text-white/50">Raised this month</span>
+              </div>
+              <div>
+                <span className="block text-3xl font-display mb-1">124</span>
+                <span className="text-sm text-white/50">Faithful Givers</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>

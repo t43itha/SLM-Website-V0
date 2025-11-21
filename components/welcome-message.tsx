@@ -3,50 +3,44 @@ import { Heart, Users, Globe } from "lucide-react"
 
 export default function WelcomeMessage() {
   return (
-    <section className="py-20 bg-white">
-      <div className="container mx-auto px-4">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+    <section className="py-32 bg-white">
+      <div className="container mx-auto px-6">
+        <div className="grid lg:grid-cols-2 gap-20 items-center">
           {/* Content */}
-          <div className="space-y-6">
-            <h2 className="text-4xl font-bold text-blue-900 leading-tight">A Place to Call Home</h2>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              At Royalhouse Chapel, we believe everyone has a purpose and a place in God's family. Whether you're
-              taking your first steps of faith or have been walking with God for years, you'll find a warm, welcoming
-              community ready to journey alongside you.
-            </p>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              Our heart is to see lives transformed by the love of Christ and to equip every person to make a difference
-              in their world.
-            </p>
+          <div>
+            <h2 className="font-display text-5xl font-normal text-[#1A1A1A] mb-8 leading-tight">
+              A sanctuary for <br />
+              <span className="text-[#E76F51] italic">your soul.</span>
+            </h2>
+            
+            <div className="space-y-6 text-lg text-[#6B7280] font-light leading-relaxed mb-10">
+              <p>
+                At Royalhouse Chapel, we believe in creating spaces where you can breathe, belong, and become. It's not about perfection; it's about presence.
+              </p>
+              <p>
+                Whether you're taking your first steps in faith or have been walking this path for years, you'll find a warm, welcoming family ready to journey alongside you.
+              </p>
+            </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-6 py-6">
-              <div className="text-center">
-                <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-2">
-                  <Heart className="h-8 w-8 text-blue-600" />
-                </div>
-                <div className="text-2xl font-bold text-blue-900">15+</div>
-                <div className="text-sm text-gray-600">Years of Ministry</div>
+            <div className="grid grid-cols-3 gap-8 py-8 border-t border-[#E5E7EB] mb-10">
+              <div>
+                <div className="text-4xl font-medium text-[#1A1A1A] mb-1">15+</div>
+                <div className="text-xs font-medium text-[#9CA3AF] uppercase tracking-widest">Years of Grace</div>
               </div>
-              <div className="text-center">
-                <div className="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-2">
-                  <Users className="h-8 w-8 text-yellow-600" />
-                </div>
-                <div className="text-2xl font-bold text-blue-900">500+</div>
-                <div className="text-sm text-gray-600">Church Family</div>
+              <div>
+                <div className="text-4xl font-medium text-[#1A1A1A] mb-1">500+</div>
+                <div className="text-xs font-medium text-[#9CA3AF] uppercase tracking-widest">Family Members</div>
               </div>
-              <div className="text-center">
-                <div className="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-2">
-                  <Globe className="h-8 w-8 text-purple-600" />
-                </div>
-                <div className="text-2xl font-bold text-blue-900">3</div>
-                <div className="text-sm text-gray-600">Mission Fields</div>
+              <div>
+                <div className="text-4xl font-medium text-[#1A1A1A] mb-1">3</div>
+                <div className="text-xs font-medium text-[#9CA3AF] uppercase tracking-widest">Mission Fields</div>
               </div>
             </div>
 
             <Button
               size="lg"
-              className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 transform hover:scale-105 transition-all duration-300"
+              className="bg-[#E76F51] hover:bg-[#F4A261] text-white px-10 py-7 rounded-full font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all"
             >
               Learn More About Us
             </Button>
@@ -54,17 +48,19 @@ export default function WelcomeMessage() {
 
           {/* Image */}
           <div className="relative">
-            <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
-              <img
-                src="/placeholder.svg?height=600&width=800"
-                alt="Church community gathering"
-                className="w-full h-full object-cover"
+            <div className="aspect-[4/5] rounded-[2rem] overflow-hidden relative shadow-2xl">
+               <img
+                src="/placeholder.svg?height=1000&width=800"
+                alt="Community gathering"
+                className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1A1A1A]/40 to-transparent"></div>
             </div>
-            {/* Floating element */}
-            <div className="absolute -bottom-6 -left-6 bg-yellow-500 text-white p-4 rounded-lg shadow-lg">
-              <p className="font-semibold">Welcome Home!</p>
-              <p className="text-sm">Every Sunday at 11 AM</p>
+            
+            {/* Floating Card */}
+            <div className="absolute -bottom-10 -left-10 bg-white p-8 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.12)] max-w-xs hidden md:block">
+              <p className="font-display text-xl text-[#1A1A1A] mb-2">Come as you are.</p>
+              <p className="text-[#6B7280] text-sm leading-relaxed">Join us this Sunday at 11 AM for a time of refreshing and renewal.</p>
             </div>
           </div>
         </div>
